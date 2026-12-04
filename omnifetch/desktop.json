@@ -1,0 +1,16 @@
+{
+  "version": "1.1.1",
+  "notes": "Smart clipboard, Ctrl+Alt+D shortcut, pin on top, browser extension support and MP3s without clipping.",
+  "pub_date": "2026-12-04T22:07:36Z",
+  "platforms": {
+    "windows-x86_64": {
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVSSUJQVEc2bkZ0RlRXeHpQL01kbEVEVVd5WVZFdjVPZldBcDg4MFJaeDZ2QXE5YU5ySjI5Z2w5N2ZZR1NnNFhNeEhBNE1Qa25BR0R5QzBMUzJ4Qzd2bjFOTllzZ3ZZSEFBPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2NDIwODI5CWZpbGU6T21uaUZldGNoXzEuMS4xX3g2NC1zZXR1cC5leGUJdmVyc2lvbjoxLjEuMQpYQXpSZHdhMTN2Sk1kckFzMGFYQnB1TVlMVWVrbG5iTDJscURqSDRGY2V2RGIybS81RUd0bmh1a2NudFduMGhOVXlyUmx5eGxKQnhEa1ZHTmFsZnZBQT09Cg==",
+      "url": "https://github.com/OliMoli/pr0phecikdev-releases/releases/download/omnifetch-desktop-v1.1.1/OmniFetch-Setup-1.1.1.exe"
+    }
+  },
+  "page": "https://github.com/OliMoli/pr0phecikdev-releases/releases/tag/omnifetch-desktop-v1.1.1",
+  "notesI18n": {
+    "pl": "Mądry schowek, skrót Ctrl+Alt+D, przypinanie okna, rozszerzenie do przeglądarki i MP3 bez przesteru.",
+    "en": "Smart clipboard, Ctrl+Alt+D shortcut, pin on top, browser extension support and MP3s without clipping."
+  }
+}
