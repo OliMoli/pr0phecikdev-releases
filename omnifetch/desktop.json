@@ -1,16 +1,16 @@
 {
-  "version": "1.1.1",
-  "notes": "Smart clipboard, Ctrl+Alt+D shortcut, pin on top, browser extension support and MP3s without clipping.",
-  "pub_date": "2026-12-04T22:07:36Z",
+  "version": "1.1.2",
+  "notes": "The tour and settings survive restarts, links open in your browser, version shown in the app.",
+  "pub_date": "2026-12-09T18:32:00Z",
   "platforms": {
     "windows-x86_64": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVSSUJQVEc2bkZ0RlRXeHpQL01kbEVEVVd5WVZFdjVPZldBcDg4MFJaeDZ2QXE5YU5ySjI5Z2w5N2ZZR1NnNFhNeEhBNE1Qa25BR0R5QzBMUzJ4Qzd2bjFOTllzZ3ZZSEFBPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2NDIwODI5CWZpbGU6T21uaUZldGNoXzEuMS4xX3g2NC1zZXR1cC5leGUJdmVyc2lvbjoxLjEuMQpYQXpSZHdhMTN2Sk1kckFzMGFYQnB1TVlMVWVrbG5iTDJscURqSDRGY2V2RGIybS81RUd0bmh1a2NudFduMGhOVXlyUmx5eGxKQnhEa1ZHTmFsZnZBQT09Cg==",
-      "url": "https://github.com/OliMoli/pr0phecikdev-releases/releases/download/omnifetch-desktop-v1.1.1/OmniFetch-Setup-1.1.1.exe"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVSSUJQVEc2bkZ0RlJQT2FUVDNrUG5nb3RXZVVTcGw0bHQ5NFZDZXVFa2IxVCttTi8xeGxnWU5qSDdLQUhHb2xiVWUxeXVpTE11Q3paMXdQM2ZQak4zQVFnU1Z3V1V6MWdFPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2NDIyOTIyCWZpbGU6T21uaUZldGNoXzEuMS4yX3g2NC1zZXR1cC5leGUJdmVyc2lvbjoxLjEuMgpqRW1MT29MVDF0VWtaZFlvWWc2ZUVKTWhpMXZsSDFZc1N6K3E3eXlkNFJNZlRyYWJXczYwLzcrYjZobTllL05XVi9iK0Iwa3dJYWxDdnRYRGxXd25Edz09Cg==",
+      "url": "https://github.com/OliMoli/pr0phecikdev-releases/releases/download/omnifetch-desktop-v1.1.2/OmniFetch-Setup-1.1.2.exe"
     }
   },
-  "page": "https://github.com/OliMoli/pr0phecikdev-releases/releases/tag/omnifetch-desktop-v1.1.1",
+  "page": "https://github.com/OliMoli/pr0phecikdev-releases/releases/tag/omnifetch-desktop-v1.1.2",
   "notesI18n": {
-    "pl": "Mądry schowek, skrót Ctrl+Alt+D, przypinanie okna, rozszerzenie do przeglądarki i MP3 bez przesteru.",
-    "en": "Smart clipboard, Ctrl+Alt+D shortcut, pin on top, browser extension support and MP3s without clipping."
+    "pl": "Samouczek i ustawienia zostają po restarcie, linki otwierają się w przeglądarce, numer wersji w aplikacji.",
+    "en": "The tour and settings survive restarts, links open in your browser, version shown in the app."
   }
 }
