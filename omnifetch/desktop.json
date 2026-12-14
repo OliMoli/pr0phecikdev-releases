@@ -1,16 +1,16 @@
 {
-  "version": "1.1.2",
-  "notes": "The tour and settings survive restarts, links open in your browser, version shown in the app.",
-  "pub_date": "2026-12-09T18:32:00Z",
+  "version": "1.2.0",
+  "notes": "Spotify playlists and albums, light theme, advanced settings (file names, speed limit, proxy, subtitles, AV1/HDR codec), chapters in files. Premium: clip a range or split by chapters, record live streams, download schedule. Fix: the tour no longer comes back on every launch.",
+  "pub_date": "2026-12-14T21:18:55Z",
   "platforms": {
     "windows-x86_64": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVSSUJQVEc2bkZ0RlJQT2FUVDNrUG5nb3RXZVVTcGw0bHQ5NFZDZXVFa2IxVCttTi8xeGxnWU5qSDdLQUhHb2xiVWUxeXVpTE11Q3paMXdQM2ZQak4zQVFnU1Z3V1V6MWdFPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2NDIyOTIyCWZpbGU6T21uaUZldGNoXzEuMS4yX3g2NC1zZXR1cC5leGUJdmVyc2lvbjoxLjEuMgpqRW1MT29MVDF0VWtaZFlvWWc2ZUVKTWhpMXZsSDFZc1N6K3E3eXlkNFJNZlRyYWJXczYwLzcrYjZobTllL05XVi9iK0Iwa3dJYWxDdnRYRGxXd25Edz09Cg==",
-      "url": "https://github.com/OliMoli/pr0phecikdev-releases/releases/download/omnifetch-desktop-v1.1.2/OmniFetch-Setup-1.1.2.exe"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVSSUJQVEc2bkZ0RlhRQk8xSDFCT25NRVkzNUx1Umt3bm9NZXBjRStYOHlYWThLZ09QZytjcmY4VDZUallpaHlOa2cyeU5iWU1ZQys1SUQwUTU4VndjV0pEUytKdHFpVFFvPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3MjgyOTIyCWZpbGU6T21uaUZldGNoXzEuMi4wX3g2NC1zZXR1cC5leGUJdmVyc2lvbjoxLjIuMApGUFZYcTlPMmw5TE95Nlh4YzJKRGhQbU5KL243SWFCclFPTWhyRG1obm41R09yYTJBWHUrT3RBVm84NzlpY0Z5ZGcxYStSeDZqQUgvQlpFdi9RN2xDUT09Cg==",
+      "url": "https://github.com/OliMoli/pr0phecikdev-releases/releases/download/omnifetch-desktop-v1.2.0/OmniFetch-Setup-1.2.0.exe"
     }
   },
-  "page": "https://github.com/OliMoli/pr0phecikdev-releases/releases/tag/omnifetch-desktop-v1.1.2",
+  "page": "https://github.com/OliMoli/pr0phecikdev-releases/releases/tag/omnifetch-desktop-v1.2.0",
   "notesI18n": {
-    "pl": "Samouczek i ustawienia zostają po restarcie, linki otwierają się w przeglądarce, numer wersji w aplikacji.",
-    "en": "The tour and settings survive restarts, links open in your browser, version shown in the app."
+    "pl": "Playlisty i albumy Spotify, jasny motyw, ustawienia zaawansowane (nazwy plików, limit prędkości, proxy, napisy, kodek AV1/HDR), rozdziały w plikach. Premium: fragment od–do i podział na rozdziały, nagrywanie transmisji na żywo, harmonogram pobierania. Poprawka: samouczek nie wraca już przy każdym uruchomieniu.",
+    "en": "Spotify playlists and albums, light theme, advanced settings (file names, speed limit, proxy, subtitles, AV1/HDR codec), chapters in files. Premium: clip a range or split by chapters, record live streams, download schedule. Fix: the tour no longer comes back on every launch."
   }
 }
