@@ -1,11 +1,11 @@
 {
   "android": {
-    "versionCode": 3,
-    "versionName": "1.2.0",
-    "url": "https://github.com/OliMoli/pr0phecikdev-releases/releases/tag/omnifetch-v1.2.0",
+    "versionCode": 4,
+    "versionName": "1.3.0",
+    "url": "https://github.com/OliMoli/pr0phecikdev-releases/releases/tag/omnifetch-v1.3.0",
     "notes": {
-      "pl": "Playlisty i albumy Spotify, jasny motyw, ustawienia zaawansowane (nazwy plików, limit prędkości, proxy, napisy, kodek AV1/HDR), rozdziały w plikach. Premium: fragment od–do i podział na rozdziały, nagrywanie transmisji na żywo, harmonogram pobierania.",
-      "en": "Spotify playlists and albums, light theme, advanced settings (file names, speed limit, proxy, subtitles, AV1/HDR codec), chapters in files. Premium: clip a range or split by chapters, record live streams, download schedule."
+      "pl": "Biblioteka: odtwarzanie losowe i powtarzanie, sortowanie, usuwanie plików pojedynczo i zbiorowo. Zbiorowe usuwanie z kolejki i historii. Piosenki otwierają się od razu na formatach audio.",
+      "en": "Library: shuffle and repeat, sorting, deleting one or many files. Bulk removal from the queue and history. Songs open straight on the audio formats."
     }
   }
 }
