@@ -1,16 +1,16 @@
 {
-  "version": "1.2.0",
-  "notes": "Spotify playlists and albums, light theme, advanced settings (file names, speed limit, proxy, subtitles, AV1/HDR codec), chapters in files. Premium: clip a range or split by chapters, record live streams, download schedule. Fix: the tour no longer comes back on every launch.",
-  "pub_date": "2026-12-14T21:18:55Z",
+  "version": "1.3.0",
+  "notes": "Library: volume slider (remembered), shuffle and repeat, sorting, deleting one or many files. Bulk removal from the queue and history. Songs open straight on the audio formats. Own title bar instead of the Windows frame.",
+  "pub_date": "2026-12-15T20:24:03Z",
   "platforms": {
     "windows-x86_64": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVSSUJQVEc2bkZ0RlhRQk8xSDFCT25NRVkzNUx1Umt3bm9NZXBjRStYOHlYWThLZ09QZytjcmY4VDZUallpaHlOa2cyeU5iWU1ZQys1SUQwUTU4VndjV0pEUytKdHFpVFFvPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3MjgyOTIyCWZpbGU6T21uaUZldGNoXzEuMi4wX3g2NC1zZXR1cC5leGUJdmVyc2lvbjoxLjIuMApGUFZYcTlPMmw5TE95Nlh4YzJKRGhQbU5KL243SWFCclFPTWhyRG1obm41R09yYTJBWHUrT3RBVm84NzlpY0Z5ZGcxYStSeDZqQUgvQlpFdi9RN2xDUT09Cg==",
-      "url": "https://github.com/OliMoli/pr0phecikdev-releases/releases/download/omnifetch-desktop-v1.2.0/OmniFetch-Setup-1.2.0.exe"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVSSUJQVEc2bkZ0RlgwUnZWbjl0RzNsUERLM21aUCtCQVFoYk1ZYzZUdmczdEs0TWhXNGhIb2lKU3pLQktsc2RzemdWdHNIcFIvWjFoNzBYQTNvRGI1Q09BTlVtdGw0c1FnPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3MzY1OTIzCWZpbGU6T21uaUZldGNoXzEuMy4wX3g2NC1zZXR1cC5leGUJdmVyc2lvbjoxLjMuMAp6dUFOVWRnZjFhNVl2Q2RuWHpQT3NaQk16K3BNbGtmSEhaQkd2WnUwWFViUHBVZ1RJcHl2RUI1cU1RUTFUbk01WEZBbnFnaDR6MllaQXdxQXBCYTJBZz09Cg==",
+      "url": "https://github.com/OliMoli/pr0phecikdev-releases/releases/download/omnifetch-desktop-v1.3.0/OmniFetch-Setup-1.3.0.exe"
     }
   },
-  "page": "https://github.com/OliMoli/pr0phecikdev-releases/releases/tag/omnifetch-desktop-v1.2.0",
+  "page": "https://github.com/OliMoli/pr0phecikdev-releases/releases/tag/omnifetch-desktop-v1.3.0",
   "notesI18n": {
-    "pl": "Playlisty i albumy Spotify, jasny motyw, ustawienia zaawansowane (nazwy plików, limit prędkości, proxy, napisy, kodek AV1/HDR), rozdziały w plikach. Premium: fragment od–do i podział na rozdziały, nagrywanie transmisji na żywo, harmonogram pobierania. Poprawka: samouczek nie wraca już przy każdym uruchomieniu.",
-    "en": "Spotify playlists and albums, light theme, advanced settings (file names, speed limit, proxy, subtitles, AV1/HDR codec), chapters in files. Premium: clip a range or split by chapters, record live streams, download schedule. Fix: the tour no longer comes back on every launch."
+    "pl": "Biblioteka: suwak głośności (zapamiętywany), odtwarzanie losowe i powtarzanie, sortowanie, usuwanie plików pojedynczo i zbiorowo. Zbiorowe usuwanie z kolejki i historii. Piosenki otwierają się od razu na formatach audio. Własny pasek okna zamiast ramki Windows.",
+    "en": "Library: volume slider (remembered), shuffle and repeat, sorting, deleting one or many files. Bulk removal from the queue and history. Songs open straight on the audio formats. Own title bar instead of the Windows frame."
   }
 }
