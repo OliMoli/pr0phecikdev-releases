@@ -1,16 +1,16 @@
 {
-  "version": "1.3.0",
-  "notes": "Library: volume slider (remembered), shuffle and repeat, sorting, deleting one or many files. Bulk removal from the queue and history. Songs open straight on the audio formats. Own title bar instead of the Windows frame.",
-  "pub_date": "2026-12-15T20:24:03Z",
+  "version": "1.3.1",
+  "notes": "Playlists: \"Everything as MP3\" takes the whole list again, and Premium shows all of it (up to 500 items). The volume slider has a more comfortable scale. The title bar no longer covers the video player.",
+  "pub_date": "2026-12-15T22:01:16Z",
   "platforms": {
     "windows-x86_64": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVSSUJQVEc2bkZ0RlgwUnZWbjl0RzNsUERLM21aUCtCQVFoYk1ZYzZUdmczdEs0TWhXNGhIb2lKU3pLQktsc2RzemdWdHNIcFIvWjFoNzBYQTNvRGI1Q09BTlVtdGw0c1FnPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3MzY1OTIzCWZpbGU6T21uaUZldGNoXzEuMy4wX3g2NC1zZXR1cC5leGUJdmVyc2lvbjoxLjMuMAp6dUFOVWRnZjFhNVl2Q2RuWHpQT3NaQk16K3BNbGtmSEhaQkd2WnUwWFViUHBVZ1RJcHl2RUI1cU1RUTFUbk01WEZBbnFnaDR6MllaQXdxQXBCYTJBZz09Cg==",
-      "url": "https://github.com/OliMoli/pr0phecikdev-releases/releases/download/omnifetch-desktop-v1.3.0/OmniFetch-Setup-1.3.0.exe"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVSSUJQVEc2bkZ0RmU1T3NVQkdiTDhBanBVL2VBWk04b2VKN2NYamg5UngwVDloMFVjNmNhK1FmN1FVY0xlWmVLMXE3Uis3clVwdmc0UzFTWFI1cDhMUG9VbUFJcGFuekFrPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3MzcxMjA1CWZpbGU6T21uaUZldGNoXzEuMy4xX3g2NC1zZXR1cC5leGUJdmVyc2lvbjoxLjMuMQpQQkdmUUd5VEhDMW50V2VTTDFMWmp0NEhkY1NEK2prdHoydUN2R2NnQnZBa0dqUzk5QkNKZFRNVUdSOFVIVmwvNXI3TDFobDNJQlR6dGl0K1lKUGtDdz09Cg==",
+      "url": "https://github.com/OliMoli/pr0phecikdev-releases/releases/download/omnifetch-desktop-v1.3.1/OmniFetch-Setup-1.3.1.exe"
     }
   },
-  "page": "https://github.com/OliMoli/pr0phecikdev-releases/releases/tag/omnifetch-desktop-v1.3.0",
+  "page": "https://github.com/OliMoli/pr0phecikdev-releases/releases/tag/omnifetch-desktop-v1.3.1",
   "notesI18n": {
-    "pl": "Biblioteka: suwak głośności (zapamiętywany), odtwarzanie losowe i powtarzanie, sortowanie, usuwanie plików pojedynczo i zbiorowo. Zbiorowe usuwanie z kolejki i historii. Piosenki otwierają się od razu na formatach audio. Własny pasek okna zamiast ramki Windows.",
-    "en": "Library: volume slider (remembered), shuffle and repeat, sorting, deleting one or many files. Bulk removal from the queue and history. Songs open straight on the audio formats. Own title bar instead of the Windows frame."
+    "pl": "Playlisty: „Wszystko jako MP3” znowu pobiera całą listę, a z Premium widać ją całą (do 500 pozycji). Suwak głośności ma wygodniejszą skalę. Pasek okna nie zasłania już odtwarzacza wideo.",
+    "en": "Playlists: \"Everything as MP3\" takes the whole list again, and Premium shows all of it (up to 500 items). The volume slider has a more comfortable scale. The title bar no longer covers the video player."
   }
 }
