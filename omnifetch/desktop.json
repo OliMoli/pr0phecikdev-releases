@@ -1,16 +1,16 @@
 {
-  "version": "1.4.2",
-  "notes": "YouTube playlists download as MP3 several times faster. Choose a separate folder when you download a playlist. Windows: one notification at the end of a long queue, and a switch to turn notifications off.",
-  "pub_date": "2026-12-23T21:31:54Z",
+  "version": "1.4.3",
+  "notes": "YouTube videos are analysed in about 3 seconds instead of 10. The recommended quality comes first. “Original track” is the original language, not a dub.",
+  "pub_date": "2026-12-23T22:42:06Z",
   "platforms": {
     "windows-x86_64": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVSSUJQVEc2bkZ0RldxY1UrbHZST1JOejdMU0RUcGtaU2xGc3FwN2RHZVhkbEVmYlQwUmVDOEY2YVZQVlhuTEdiNEVWWUNaVDBJTjZqZHpOQ1NxSDBqTTcwaGU3Q2FHV1FJPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk4MDYxNDQzCWZpbGU6T21uaUZldGNoXzEuNC4yX3g2NC1zZXR1cC5leGUJdmVyc2lvbjoxLjQuMgp5QUxnNWVteDdpUDBLV0gyNzhVVWtWaE90aTdwcVZvTU9LQktPQUtHSzhJWjZUQ0pJanB4YlhwTVJoNXBBdGVqK1dOOVVBRHZMeEk0NnNMdUxjV0NBQT09Cg==",
-      "url": "https://github.com/OliMoli/pr0phecikdev-releases/releases/download/omnifetch-desktop-v1.4.2/OmniFetch-Setup-1.4.2.exe"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVSSUJQVEc2bkZ0RmJaZ0h2VzJQUVFVSG80WStFdTlPWEtDbUJxVzMwYXE1V0RDLzB0Y3NjaER3K0gvMGE2SHVKWUlxaFhNTEZzREptcThnMEhIblRJcjJvc3RZdXBFWlF3PQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk4MDY1NjU0CWZpbGU6T21uaUZldGNoXzEuNC4zX3g2NC1zZXR1cC5leGUJdmVyc2lvbjoxLjQuMwpDc25qTDNGd21CL1lTNHVaZVd2djBBRExhNjhJUGwzeVZ1ckFRdlBOUmpwV1lkQThYU0xBS2NnT3BFV3R4OUJFZWNJSFcyb2Jsb3pFQ1FFNVNCMFJEZz09Cg==",
+      "url": "https://github.com/OliMoli/pr0phecikdev-releases/releases/download/omnifetch-desktop-v1.4.3/OmniFetch-Setup-1.4.3.exe"
     }
   },
-  "page": "https://github.com/OliMoli/pr0phecikdev-releases/releases/tag/omnifetch-desktop-v1.4.2",
+  "page": "https://github.com/OliMoli/pr0phecikdev-releases/releases/tag/omnifetch-desktop-v1.4.3",
   "notesI18n": {
-    "pl": "Playlisty z YouTube jako MP3 pobierają się kilka razy szybciej. Wybór osobnego folderu przy pobieraniu playlisty. Windows: jedno powiadomienie na koniec długiej kolejki i wyłącznik powiadomień.",
-    "en": "YouTube playlists download as MP3 several times faster. Choose a separate folder when you download a playlist. Windows: one notification at the end of a long queue, and a switch to turn notifications off."
+    "pl": "Analiza filmów z YouTube trwa ok. 3 sekund zamiast 10. Zalecana jakość jest pierwsza na liście. „Oryginalna ścieżka” to zawsze oryginalny język, a nie dubbing.",
+    "en": "YouTube videos are analysed in about 3 seconds instead of 10. The recommended quality comes first. “Original track” is the original language, not a dub."
   }
 }
