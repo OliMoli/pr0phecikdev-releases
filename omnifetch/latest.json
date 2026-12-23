@@ -1,11 +1,11 @@
 {
   "android": {
-    "versionCode": 8,
-    "versionName": "1.4.2",
-    "url": "https://github.com/OliMoli/pr0phecikdev-releases/releases/tag/omnifetch-v1.4.2",
+    "versionCode": 9,
+    "versionName": "1.4.3",
+    "url": "https://github.com/OliMoli/pr0phecikdev-releases/releases/tag/omnifetch-v1.4.3",
     "notes": {
-      "pl": "Playlisty z YouTube jako MP3 pobierają się kilka razy szybciej. Wybór osobnego folderu przy pobieraniu playlisty. Windows: jedno powiadomienie na koniec długiej kolejki i wyłącznik powiadomień.",
-      "en": "YouTube playlists download as MP3 several times faster. Choose a separate folder when you download a playlist. Windows: one notification at the end of a long queue, and a switch to turn notifications off."
+      "pl": "Analiza filmów z YouTube trwa ok. 3 sekund zamiast 10. Zalecana jakość jest pierwsza na liście. „Oryginalna ścieżka” to zawsze oryginalny język, a nie dubbing.",
+      "en": "YouTube videos are analysed in about 3 seconds instead of 10. The recommended quality comes first. “Original track” is the original language, not a dub."
     }
   }
 }
