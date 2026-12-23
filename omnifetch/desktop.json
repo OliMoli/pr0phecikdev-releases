@@ -1,16 +1,16 @@
 {
-  "version": "1.4.1",
-  "notes": "Fixed downloads with emoji or unusual letters in the name. A copied link goes straight into the field, the page moves to the formats after analysis, and recent downloads stay in the Queue with a folder button.",
-  "pub_date": "2026-12-23T20:40:14Z",
+  "version": "1.4.2",
+  "notes": "YouTube playlists download as MP3 several times faster. Choose a separate folder when you download a playlist. Windows: one notification at the end of a long queue, and a switch to turn notifications off.",
+  "pub_date": "2026-12-23T21:31:54Z",
   "platforms": {
     "windows-x86_64": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVSSUJQVEc2bkZ0RlZhUU1sQkxRS2k5RjlLOUNGNjExZVZ4aW1xNGhIS3BpbEdWY0dpbENnNUNESkdSSHgrSUUvN29ISUUxWGNFb3VCdjU0VngvaW1RcFdUVHh2YTdYZ0FNPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk4MDU1NzI1CWZpbGU6T21uaUZldGNoXzEuNC4xX3g2NC1zZXR1cC5leGUJdmVyc2lvbjoxLjQuMQp0ZmI4Rm5Yc1dqY2tmUTFGdWVmNU85THlWSk5QeTNtMWZVRzRKNjlUcGt6Q0pRYmNMQkV0UE5ndFMxTGJ6eTJKbE81RGplWUVGaWVVSWdNSTBKeXdCdz09Cg==",
-      "url": "https://github.com/OliMoli/pr0phecikdev-releases/releases/download/omnifetch-desktop-v1.4.1/OmniFetch-Setup-1.4.1.exe"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVSSUJQVEc2bkZ0RldxY1UrbHZST1JOejdMU0RUcGtaU2xGc3FwN2RHZVhkbEVmYlQwUmVDOEY2YVZQVlhuTEdiNEVWWUNaVDBJTjZqZHpOQ1NxSDBqTTcwaGU3Q2FHV1FJPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk4MDYxNDQzCWZpbGU6T21uaUZldGNoXzEuNC4yX3g2NC1zZXR1cC5leGUJdmVyc2lvbjoxLjQuMgp5QUxnNWVteDdpUDBLV0gyNzhVVWtWaE90aTdwcVZvTU9LQktPQUtHSzhJWjZUQ0pJanB4YlhwTVJoNXBBdGVqK1dOOVVBRHZMeEk0NnNMdUxjV0NBQT09Cg==",
+      "url": "https://github.com/OliMoli/pr0phecikdev-releases/releases/download/omnifetch-desktop-v1.4.2/OmniFetch-Setup-1.4.2.exe"
     }
   },
-  "page": "https://github.com/OliMoli/pr0phecikdev-releases/releases/tag/omnifetch-desktop-v1.4.1",
+  "page": "https://github.com/OliMoli/pr0phecikdev-releases/releases/tag/omnifetch-desktop-v1.4.2",
   "notesI18n": {
-    "pl": "Naprawione pobieranie filmów z emotkami i nietypowymi literami w nazwie. Skopiowany link sam trafia w pole, po analizie od razu widać rozdzielczości, a ostatnie pobrania zostają w Kolejce z przyciskiem do folderu.",
-    "en": "Fixed downloads with emoji or unusual letters in the name. A copied link goes straight into the field, the page moves to the formats after analysis, and recent downloads stay in the Queue with a folder button."
+    "pl": "Playlisty z YouTube jako MP3 pobierają się kilka razy szybciej. Wybór osobnego folderu przy pobieraniu playlisty. Windows: jedno powiadomienie na koniec długiej kolejki i wyłącznik powiadomień.",
+    "en": "YouTube playlists download as MP3 several times faster. Choose a separate folder when you download a playlist. Windows: one notification at the end of a long queue, and a switch to turn notifications off."
   }
 }
