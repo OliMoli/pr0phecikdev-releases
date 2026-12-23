@@ -1,11 +1,11 @@
 {
   "android": {
-    "versionCode": 6,
-    "versionName": "1.4.0",
-    "url": "https://github.com/OliMoli/pr0phecikdev-releases/releases/tag/omnifetch-v1.4.0",
+    "versionCode": 7,
+    "versionName": "1.4.1",
+    "url": "https://github.com/OliMoli/pr0phecikdev-releases/releases/tag/omnifetch-v1.4.1",
     "notes": {
-      "pl": "Karaoke w Bibliotece: tekst piosenki w rytm muzyki (włącz w ustawieniach). Wygodniejszy odtwarzacz na telefonie. „Później” przy aktualizacji zostawia przycisk, zamiast ją ukrywać.",
-      "en": "Karaoke in the Library: lyrics in time with the music (turn it on in Settings). A player that is easier to use on phones. \"Later\" keeps a button for the update instead of hiding it."
+      "pl": "Naprawione pobieranie filmów z emotkami i nietypowymi literami w nazwie. Skopiowany link sam trafia w pole, po analizie od razu widać rozdzielczości, a ostatnie pobrania zostają w Kolejce z przyciskiem do folderu.",
+      "en": "Fixed downloads with emoji or unusual letters in the name. A copied link goes straight into the field, the page moves to the formats after analysis, and recent downloads stay in the Queue with a folder button."
     }
   }
 }
