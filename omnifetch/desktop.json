@@ -1,16 +1,16 @@
 {
-  "version": "1.4.0",
-  "notes": "Karaoke in the Library: lyrics in time with the music (turn it on in Settings). A player that is easier to use on phones. \"Later\" keeps a button for the update instead of hiding it.",
-  "pub_date": "2026-12-23T19:17:36Z",
+  "version": "1.4.1",
+  "notes": "Fixed downloads with emoji or unusual letters in the name. A copied link goes straight into the field, the page moves to the formats after analysis, and recent downloads stay in the Queue with a folder button.",
+  "pub_date": "2026-12-23T20:40:14Z",
   "platforms": {
     "windows-x86_64": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVSSUJQVEc2bkZ0RllNNW41a0RtdDZHbnRLQmwyQUJ5RDM2UUt6a2FQMVNXL0hxL0VsRUZ3M29NaGtJUEU0WXc1V2dDZkpSMVpCbEQxUzRPRVBSdUE4Y2NGdk5nQWozdEFjPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3Mzc0NDM1CWZpbGU6T21uaUZldGNoXzEuNC4wX3g2NC1zZXR1cC5leGUJdmVyc2lvbjoxLjQuMAp3UEgrU2VXalZ6M0VqYWVoWlhTY0pTaFhWSU51b3VFZFpOQzJML3QrWW5NK3J2bzhYVG0rWWp1MFREbXRUbEFrSVZmRUh6NkhRamZ5cmNhamZhdmREZz09Cg==",
-      "url": "https://github.com/OliMoli/pr0phecikdev-releases/releases/download/omnifetch-desktop-v1.4.0/OmniFetch-Setup-1.4.0.exe"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVSSUJQVEc2bkZ0RlZhUU1sQkxRS2k5RjlLOUNGNjExZVZ4aW1xNGhIS3BpbEdWY0dpbENnNUNESkdSSHgrSUUvN29ISUUxWGNFb3VCdjU0VngvaW1RcFdUVHh2YTdYZ0FNPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk4MDU1NzI1CWZpbGU6T21uaUZldGNoXzEuNC4xX3g2NC1zZXR1cC5leGUJdmVyc2lvbjoxLjQuMQp0ZmI4Rm5Yc1dqY2tmUTFGdWVmNU85THlWSk5QeTNtMWZVRzRKNjlUcGt6Q0pRYmNMQkV0UE5ndFMxTGJ6eTJKbE81RGplWUVGaWVVSWdNSTBKeXdCdz09Cg==",
+      "url": "https://github.com/OliMoli/pr0phecikdev-releases/releases/download/omnifetch-desktop-v1.4.1/OmniFetch-Setup-1.4.1.exe"
     }
   },
-  "page": "https://github.com/OliMoli/pr0phecikdev-releases/releases/tag/omnifetch-desktop-v1.4.0",
+  "page": "https://github.com/OliMoli/pr0phecikdev-releases/releases/tag/omnifetch-desktop-v1.4.1",
   "notesI18n": {
-    "pl": "Karaoke w Bibliotece: tekst piosenki w rytm muzyki (włącz w ustawieniach). Wygodniejszy odtwarzacz na telefonie. „Później” przy aktualizacji zostawia przycisk, zamiast ją ukrywać.",
-    "en": "Karaoke in the Library: lyrics in time with the music (turn it on in Settings). A player that is easier to use on phones. \"Later\" keeps a button for the update instead of hiding it."
+    "pl": "Naprawione pobieranie filmów z emotkami i nietypowymi literami w nazwie. Skopiowany link sam trafia w pole, po analizie od razu widać rozdzielczości, a ostatnie pobrania zostają w Kolejce z przyciskiem do folderu.",
+    "en": "Fixed downloads with emoji or unusual letters in the name. A copied link goes straight into the field, the page moves to the formats after analysis, and recent downloads stay in the Queue with a folder button."
   }
 }
