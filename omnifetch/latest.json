@@ -1,11 +1,11 @@
 {
   "android": {
-    "versionCode": 7,
-    "versionName": "1.4.1",
-    "url": "https://github.com/OliMoli/pr0phecikdev-releases/releases/tag/omnifetch-v1.4.1",
+    "versionCode": 8,
+    "versionName": "1.4.2",
+    "url": "https://github.com/OliMoli/pr0phecikdev-releases/releases/tag/omnifetch-v1.4.2",
     "notes": {
-      "pl": "Naprawione pobieranie filmów z emotkami i nietypowymi literami w nazwie. Skopiowany link sam trafia w pole, po analizie od razu widać rozdzielczości, a ostatnie pobrania zostają w Kolejce z przyciskiem do folderu.",
-      "en": "Fixed downloads with emoji or unusual letters in the name. A copied link goes straight into the field, the page moves to the formats after analysis, and recent downloads stay in the Queue with a folder button."
+      "pl": "Playlisty z YouTube jako MP3 pobierają się kilka razy szybciej. Wybór osobnego folderu przy pobieraniu playlisty. Windows: jedno powiadomienie na koniec długiej kolejki i wyłącznik powiadomień.",
+      "en": "YouTube playlists download as MP3 several times faster. Choose a separate folder when you download a playlist. Windows: one notification at the end of a long queue, and a switch to turn notifications off."
     }
   }
 }
