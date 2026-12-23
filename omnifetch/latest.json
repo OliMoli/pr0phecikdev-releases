@@ -1,11 +1,11 @@
 {
   "android": {
-    "versionCode": 5,
-    "versionName": "1.3.1",
-    "url": "https://github.com/OliMoli/pr0phecikdev-releases/releases/tag/omnifetch-v1.3.1",
+    "versionCode": 6,
+    "versionName": "1.4.0",
+    "url": "https://github.com/OliMoli/pr0phecikdev-releases/releases/tag/omnifetch-v1.4.0",
     "notes": {
-      "pl": "Playlisty: „Wszystko jako MP3” znowu pobiera całą listę, a z Premium widać ją całą (do 500 pozycji).",
-      "en": "Playlists: \"Everything as MP3\" takes the whole list again, and Premium shows all of it (up to 500 items)."
+      "pl": "Karaoke w Bibliotece: tekst piosenki w rytm muzyki (włącz w ustawieniach). Wygodniejszy odtwarzacz na telefonie. „Później” przy aktualizacji zostawia przycisk, zamiast ją ukrywać.",
+      "en": "Karaoke in the Library: lyrics in time with the music (turn it on in Settings). A player that is easier to use on phones. \"Later\" keeps a button for the update instead of hiding it."
     }
   }
 }
